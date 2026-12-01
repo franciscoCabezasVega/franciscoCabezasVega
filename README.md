@@ -207,4 +207,4 @@ PWA to prepare for ISTQB Foundation Level with spaced repetition and an exam sim
   <i>"Quality is not a phase — it's a continuous, collaborative practice."</i>
 </p>
 
-<!-- experience-checked: 2026-11-09 -->
+<!-- experience-checked: 2026-12-01 -->
