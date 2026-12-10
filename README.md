@@ -90,10 +90,13 @@ I see QA moving from running tests to **designing quality systems**: defining wh
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azure-devops)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white)
 
 **🔌 API & performance** &nbsp;
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![REST Assured](https://img.shields.io/badge/REST_Assured-009688?style=flat-square)
+![Karate](https://img.shields.io/badge/Karate-2B7A3D?style=flat-square)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apache-jmeter&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
@@ -112,6 +115,7 @@ I see QA moving from running tests to **designing quality systems**: defining wh
 
 **📊 Management** &nbsp;
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
 ![Xray](https://img.shields.io/badge/Xray-00C853?style=flat-square)
 ![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=flat-square&logo=clickup&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
@@ -147,6 +151,8 @@ Next.js and Supabase app that scores monthly squad tasks, with AI-written report
 ---
 
 ### [Playwright Automation Framework](https://github.com/franciscoCabezasVega/seek-reto-tecnico-qa-engineer)
+
+*February 2026 – present*
 
 TypeScript and Playwright E2E framework for a social platform, with full QA documentation.
 
