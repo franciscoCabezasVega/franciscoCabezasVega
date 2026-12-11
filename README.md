@@ -177,7 +177,7 @@ PWA to prepare for ISTQB Foundation Level with spaced repetition and an exam sim
 
 **Tech:** Next.js · TypeScript · PWA · Jest
 
-[![View Demo](https://img.shields.io/badge/View-Demo-blue?style=for-the-badge)](https://istqb-frontend-static.onrender.com/)
+[![View Demo](https://img.shields.io/badge/View-Demo-blue?style=for-the-badge)](https://istqb-study-app.amplify.app/)
 [![View Code](https://img.shields.io/badge/View-Code-black?style=for-the-badge&logo=github)](https://github.com/franciscoCabezasVega/ISTQB-Study-App)
 
 ---
