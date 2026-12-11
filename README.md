@@ -55,6 +55,8 @@ I see QA moving from running tests to **designing quality systems**: defining wh
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=github)
 ![MCP](https://img.shields.io/badge/MCP-blueviolet?style=flat-square)
+![DeepEval](https://img.shields.io/badge/DeepEval-LLM_evaluation-6D28D9?style=flat-square)
+![RAGAS](https://img.shields.io/badge/RAGAS-RAG_evaluation-0F766E?style=flat-square)
 ![TypeSafe Jev](https://img.shields.io/badge/TypeSafe_Jev-111827?style=flat-square)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 
