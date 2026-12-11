@@ -110,6 +110,9 @@ I see QA moving from running tests to **designing quality systems**: defining wh
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 ![Faker.js](https://img.shields.io/badge/Faker.js-6CB33F?style=flat-square)
 ![Allure](https://img.shields.io/badge/Allure-FFB400?style=flat-square)
+![BrowserStack](https://img.shields.io/badge/BrowserStack-FF6C37?style=flat-square&logo=browserstack&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqubeserver&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testing-library&logoColor=white)
 ![Lighthouse CI](https://img.shields.io/badge/Lighthouse_CI-F44B21?style=flat-square&logo=lighthouse&logoColor=white)
 
