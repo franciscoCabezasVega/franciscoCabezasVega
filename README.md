@@ -99,6 +99,7 @@ I see QA moving from running tests to **designing quality systems**: defining wh
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![REST Assured](https://img.shields.io/badge/REST_Assured-009688?style=flat-square)
 ![Karate](https://img.shields.io/badge/Karate-2B7A3D?style=flat-square)
+![SoapUI](https://img.shields.io/badge/SoapUI-6DB33F?style=flat-square)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apache-jmeter&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
