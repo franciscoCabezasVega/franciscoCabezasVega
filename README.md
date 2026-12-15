@@ -101,7 +101,12 @@ I see QA moving from running tests to **designing quality systems**: defining wh
 ![Karate](https://img.shields.io/badge/Karate-2B7A3D?style=flat-square)
 ![SoapUI](https://img.shields.io/badge/SoapUI-6DB33F?style=flat-square)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apache-jmeter&logoColor=white)
+
+**🧩 Unit & usability testing** &nbsp;
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Usability](https://img.shields.io/badge/Usability_Testing-Nielsen_Heuristics-7C3AED?style=flat-square)
 
 **🗄️ Data** &nbsp;
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
